@@ -1,0 +1,6 @@
+{
+  "name": "Onboarding and Credentialing Portal",
+  "description": "A professional and responsive onboarding and credentialing portal for Ravex Web Solutions candidates to submit details, upload documents, track progress, with full Google Sheet database sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
